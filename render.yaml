@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: student-attendance-server
+    env: node
+    rootDir: server
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: MONGO_URI
+        sync: false
